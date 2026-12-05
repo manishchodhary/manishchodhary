@@ -4,7 +4,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech IT Student
+- 🎓 B.Tech Student
 
 
 ## 🚀 Tech Stack
